@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "sentinel2-river-turbidity: Sentinel-2 turbidity and TSS retrieval pipeline"
+authors:
+  - family-names: Hassan
+    given-names: Md. Nahid
+version: 0.1.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/hassannahid2205/sentinel2-river-turbidity"
